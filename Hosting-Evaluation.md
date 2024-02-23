@@ -18,11 +18,28 @@ Dabei sind vor allem folgende Kriterien Relevant:
 
 ## Hosting Lösungen
 
-| Hosting Platform 	| Service                          	| Info 	| Stack 	| Startzeit 	| Vorteile 	| Nachteile 	| Preis 	|
-|------------------	|----------------------------------	|------	|-------	|-----------	|----------	|-----------	|-------	|
-| Azure            	| Computing: Container Apps<br>DB: 	|      	|       	| 5-20 sek  	|          	|           	|       	|
-| AWS              	| AWS Lambda                       	|      	|       	|           	|          	|           	|       	|
-| Google           	| Cloud Run                        	|      	|       	|           	|          	|           	|       	|
-| Cloudflare       	| Cloudflare Workers               	|      	|       	|           	|          	|           	|       	|
+### Azure
+Computing: Container Apps<br>
+DB: Azure SQL Database Serverless
+
+**Stack**<br>
+Mit Docker freie Auswahl. Z.B. Spring boot + thymeleaf oder quarkus mit Qute
+
+### Cloudflare
+proprietär und Vendor Lock-in? Node.js support?
+Computing: Cloudflare Workers
+DB: D1?
+
+**Stack**<br>
+Unterstützt nur JavaScript*. Als Server node.js + ejs
+
+## Vergleich
+
+| Hosting Platform 	| Service                          	| Info 	| Startzeit 	| Vorteile 	| Nachteile 	| Preis 	|
+|------------------	|----------------------------------	|------	|-----------	|----------	|-----------	|-------	|
+| Azure            	| Computing: Container Apps<br>DB: 	|      	| 5-20 sek  	|          	|           	|       	|
+| AWS              	| AWS Lambda                       	|      	|           	|          	|           	|       	|
+| Google           	| Cloud Run                        	|      	|           	|          	|           	|       	|
+| Cloudflare       	| Cloudflare Workers               	|      	|           	|          	|           	|       	|
 
 ## Entscheidung
